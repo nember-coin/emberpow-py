@@ -1,0 +1,11 @@
+emberpow
+Copyright (c) 2026 Nember developers
+
+This product includes the Keccak-f[800] permutation from ethash
+(https://github.com/chfast/ethash), Copyright 2018-2019 Pawel Bylica,
+licensed under the Apache License, Version 2.0 (src/emberpow/keccakf800.c,
+unchanged).
+
+The light hash follows progpow::hash_no_verify() of the Ravencoin node
+(KawPow, Apache-2.0 ethash code), with the KawPow constant "RAVENCOINKAWPOW"
+replaced by "NEMBER-EMBERPOW".

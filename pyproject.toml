@@ -1,0 +1,31 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "emberpow"
+version = "1.0.0"
+description = "EmberPow light hash for Nember (NEMB) block headers"
+readme = "README.md"
+license = "Apache-2.0"
+license-files = ["LICENSE", "NOTICE"]
+requires-python = ">=3.10"
+authors = [{ name = "Nember developers" }]
+
+[project.urls]
+Homepage = "https://nember.org"
+Source = "https://github.com/nember-coin/emberpow-py"
+Algorithm = "https://nember.org/docs/emberpow/"
+
+[project.optional-dependencies]
+test = ["pytest"]
+
+[tool.setuptools]
+package-dir = { "" = "src" }
+packages = ["emberpow"]
+
+[tool.setuptools.exclude-package-data]
+emberpow = ["*.c"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
