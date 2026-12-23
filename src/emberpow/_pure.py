@@ -5,7 +5,7 @@
 A slow, independent reference used to cross-check the C extension. It follows
 progpow::hash_no_verify() of the Nember node: two Keccak-f[800] permutations
 whose free state words are filled with the 15-character constant
-"NEMBER-EMBERPOW" (Ravencoin's KawPow uses "RAVENCOINKAWPOW").
+"NEMBER-EMBERPOW" (Ravencoin's KawPow uses "rAVENCOINKAWPOW").
 """
 
 import struct
