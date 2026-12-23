@@ -17,7 +17,7 @@
 
 #include "keccakf800.c"
 
-/* "NEMBER-EMBERPOW": the free Keccak state words (Ravencoin: "RAVENCOINKAWPOW"). */
+/* "NEMBER-EMBERPOW": the free Keccak state words (Ravencoin: "rAVENCOINKAWPOW"). */
 static const uint32_t nember_emberpow[15] = {
     0x4E, 0x45, 0x4D, 0x42, 0x45, 0x52, 0x2D, /* N E M B E R - */
     0x45, 0x4D, 0x42, 0x45, 0x52, 0x50, 0x4F, 0x57, /* E M B E R P O W */

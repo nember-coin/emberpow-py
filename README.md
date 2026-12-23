@@ -12,7 +12,7 @@ final_hash = emberpow.light_verify(header_hash, mix_hash, nonce)  # 32 bytes
 package, so ElectrumX's Ravencoin code can use it unchanged. It computes the
 final hash from the header hash, the 64-bit nonce and the mix hash, like the
 node's `progpow::hash_no_verify()`. EmberPow differs from KawPow here only in
-the 15 Keccak padding words: `NEMBER-EMBERPOW` instead of `RAVENCOINKAWPOW`.
+the 15 Keccak padding words: `NEMBER-EMBERPOW` instead of `rAVENCOINKAWPOW`.
 
 It does **not** recompute the mix hash: that needs the 2.5 GB DAG. A client
 that uses it trusts the mix hash it is given.

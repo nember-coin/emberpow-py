@@ -7,5 +7,5 @@ licensed under the Apache License, Version 2.0 (src/emberpow/keccakf800.c,
 unchanged).
 
 The light hash follows progpow::hash_no_verify() of the Ravencoin node
-(KawPow, Apache-2.0 ethash code), with the KawPow constant "RAVENCOINKAWPOW"
+(KawPow, Apache-2.0 ethash code), with the KawPow constant "rAVENCOINKAWPOW"
 replaced by "NEMBER-EMBERPOW".
